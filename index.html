@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product App</title>
+    <style>
+        body{font-family:Arial;padding:20px}
+        input,select,button{margin:5px;padding:6px}
+        img{border-radius:5px}
+        .card{border:1px solid #ccc;padding:10px;margin:10px;width:220px;display:inline-block}
+    </style>
+</head>
+<body>
+
+<h2>Add Product</h2>
+
+<input id="title" placeholder="Title">
+<input id="price" type="number" placeholder="Price">
+
+<input type="file" id="image" accept="image/*">
+
+<input id="category" placeholder="Category">
+
+<button onclick="addProduct()">Add Product</button>
+
+<hr>
+
+<input id="search" placeholder="Search by title" onkeyup="searchProduct()">
+
+<select onchange="sortProduct(this.value)">
+    <option value="">Sort by price</option>
+    <option value="low">Low to High</option>
+    <option value="high">High to Low</option>
+</select>
+
+<select id="categoryFilter" onchange="filterCategory(this.value)">
+    <option value="">All Categories</option>
+</select>
+
+<hr>
+
+<div id="productList"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
